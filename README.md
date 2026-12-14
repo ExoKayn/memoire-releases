@@ -9,15 +9,15 @@
 Un éditeur pour écrire un TFE ou un mémoire. Le plan académique est prêt dès le départ, les notes, les citations et la bibliographie suivent toutes seules, et le travail sort en PDF ou en .odt selon le modèle de ton école.
 
 - Pages liminaires, parties numérotées sur trois niveaux, annexes, table des matières tenue à jour.
-- Notes de bas de page, figures et tableaux légendés, fiches sources (import Zotero, ISBN, DOI ou adresse).
-- Citations et bibliographie en ISO 690, APA 7 ou en notes ; page de titre et mise en page selon le modèle.
+- Notes de bas de page, figures et tableaux légendés (images glissées ou collées, largeur à la poignée), fiches sources (import Zotero, ISBN, DOI ou adresse).
+- Citations et bibliographie en ISO 690, APA 7 ou en notes ; page de titre avec le logo de l'école et mise en page selon le modèle.
 - Commentaires du promoteur en marge, échéances et objectifs de mots, carnet de recherche, versions automatiques.
 
 **Télécharger** : [dernière version](https://github.com/ExoKayn/memoire-releases/releases/latest)
 
 ### Installer
 
-Chaque appli se télécharge sur sa page de versions : Windows (installateur `.exe`), macOS (`.zip`, puces Apple et Intel) et Linux (`.AppImage`). Elles préviennent elles-mêmes quand une nouvelle version sort.
+Chaque appli se télécharge sur sa page de versions : Windows (installateur `.exe`), macOS (le `.zip` « universal », pour puce Apple ou Intel) et Linux (`.AppImage`). Elles préviennent elles-mêmes quand une nouvelle version sort.
 
 Les applis ne sont pas signées. Sous Windows, « Informations complémentaires » puis « Exécuter quand même ». Sous macOS, clic droit sur l'appli puis « Ouvrir » la première fois. Sous Linux, rendre l'AppImage exécutable.
 
@@ -44,15 +44,15 @@ Quatre applis de bureau pour écrire, chacune à sa place : Plume pour le blog, 
 An editor for writing a school project or a thesis. The academic outline is ready from the start, notes, citations and bibliography follow by themselves, and the work comes out as PDF or .odt following your school's template.
 
 - Front matter, parts numbered on three levels, appendices, table of contents kept up to date.
-- Footnotes, captioned figures and tables, source records (Zotero import, ISBN, DOI or web address).
-- Citations and bibliography in ISO 690, APA 7 or as notes; title page and layout from the template.
+- Footnotes, captioned figures and tables (images dragged or pasted, width set with a handle), source records (Zotero import, ISBN, DOI or web address).
+- Citations and bibliography in ISO 690, APA 7 or as notes; title page with the school's logo and layout from the template.
 - Supervisor comments in the margin, deadlines and word goals, research notebook, automatic versions.
 
 **Download**: [latest release](https://github.com/ExoKayn/memoire-releases/releases/latest)
 
 ### Install
 
-Each app is downloaded from its releases page: Windows (`.exe` installer), macOS (`.zip`, Apple silicon and Intel) and Linux (`.AppImage`). They tell you themselves when a new version is out.
+Each app is downloaded from its releases page: Windows (`.exe` installer), macOS (the “universal” `.zip`, for Apple silicon or Intel) and Linux (`.AppImage`). They tell you themselves when a new version is out.
 
 The apps are not signed. On Windows, “More info” then “Run anyway”. On macOS, right-click the app then “Open” the first time. On Linux, make the AppImage executable.
 
