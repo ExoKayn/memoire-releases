@@ -12,6 +12,7 @@ Un éditeur pour écrire un TFE ou un mémoire. Le plan académique est prêt d�
 - Notes de bas de page, figures et tableaux légendés (images glissées ou collées, largeur à la poignée), fiches sources (import Zotero, ISBN, DOI ou adresse).
 - Citations et bibliographie en ISO 690, APA 7 ou en notes ; page de titre avec le logo de l'école et mise en page selon le modèle.
 - Commentaires du promoteur en marge, échéances et objectifs de mots, carnet de recherche, versions automatiques.
+- Aide pour chaque section, remarques à relire avant de remettre, relecture en quatre passes, préparation de la défense orale et feuille d'errata.
 
 **Télécharger** : [dernière version](https://github.com/ExoKayn/memoire-releases/releases/latest)
 
@@ -47,6 +48,7 @@ An editor for writing a school project or a thesis. The academic outline is read
 - Footnotes, captioned figures and tables (images dragged or pasted, width set with a handle), source records (Zotero import, ISBN, DOI or web address).
 - Citations and bibliography in ISO 690, APA 7 or as notes; title page with the school's logo and layout from the template.
 - Supervisor comments in the margin, deadlines and word goals, research notebook, automatic versions.
+- Help for each section, remarks to go over before handing in, proofreading in four passes, oral defence preparation and an errata sheet.
 
 **Download**: [latest release](https://github.com/ExoKayn/memoire-releases/releases/latest)
 
